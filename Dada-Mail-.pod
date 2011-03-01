@@ -1,0 +1,24 @@
+=head1 Dada Mail!
+
+=head1 Documentation
+
+=over
+
+=item * Complete Documentation
+
+
+L<http://dadamailproject.com/d>
+
+=item * Dada Mail Developer Site
+
+
+L<http://dev.dadamailproject.com/>
+
+=item * Developer Mailing List
+
+
+L<http://dadamailproject.com/cgi-bin/dada/mail.cgi/list/dadadev>
+
+=back
+
+
