@@ -13,3 +13,19 @@ I<I've used Mailman in the past, and it's behavior is that is sends a moderation
 I<I'm using Dada mail for a small private subscription list. The logic behind this is that sometimes when a subscribed user sends or replies to a message on this list, they sometimes select (willingly or by accident) another account in their e-mailclient.>
 
 I<Perhaps this can be feature request? So that there's an option to allow messages from unsubscribed email-addresses to go to the moderator queue?>
+
+=head2 Sender Header
+
+=head3 Adding the Sender header to emails
+
+L<http://dadamailproject.com/support/boards/viewtopic.php?f=7&t=2770>
+
+I'd love for Dada Mail to (optionally) add a Sender header to outbound mail, as some other mailing list apps already do. It particularly makes sense for discussion lists, where the From header is always that of the person sending the email through the list, and therefore the From header varies from email to email (and might not always be recognised by the recipients in a large mailing list). The Sender header then can be set to the identity of the mailing list itself, which then provides a quick and easy way for the recipeints to see that the email came from that list, particularly when they don't recognise the name in the From header. However even for announce-only lists, the Sender header might be useful in some cases.
+
+Some mail clients will even display the Sender header by showing that the email came from "Mailing List Name on behalf of John Smith", which can be particularly helpful.
+
+The Sender header should be customisable on a list-by-list basis. Both the "name" part and the "email" part of the Sender header should be customisable. Some list owners might want to set the Sender header to that of the list owner's address (bounce address), while other owners might want to set the Sender header to the discussion list (Dada Bridge) address. Yet other owners might not want/need the Sender header at all, so it should be disabled by default and only available for those who want it.
+
+Other benefits include making it easier for the recipients to filter the emails (they can filter on the Sender header), and making it easier for the recipients to whitelist the emails (by adding the list's address, which is contained in the Sender header, to their whitelist or their address book). The Sender header is also used by some mail authentication schemes, such as Sender-ID and DomainKeys, for authentication of mail sent from a mailing list.
+
+For further information on why I think the Sender header is a good idea, please check out the discussion at the above URL.
