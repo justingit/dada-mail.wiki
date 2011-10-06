@@ -29,3 +29,7 @@ The Sender header should be customisable on a list-by-list basis. Both the "name
 Other benefits include making it easier for the recipients to filter the emails (they can filter on the Sender header), and making it easier for the recipients to whitelist the emails (by adding the list's address, which is contained in the Sender header, to their whitelist or their address book). The Sender header is also used by some mail authentication schemes, such as Sender-ID and DomainKeys, for authentication of mail sent from a mailing list.
 
 For further information on why I think the Sender header is a good idea, please check out the discussion at the above URL.
+
+=head2 Amazon SES
+
+The error messages about blacklisted email addresses, going over a sending quota are pretty easy to grok and it would be nice if there was more close integration with Dada Mail and SES for these. for example, if Amazon SES comes back that you're over your sending quota for the day, well, stop sending messages! :) 
