@@ -33,3 +33,7 @@ For further information on why I think the Sender header is a good idea, please 
 =head2 Amazon SES
 
 The error messages about blacklisted email addresses, going over a sending quota are pretty easy to grok and it would be nice if there was more close integration with Dada Mail and SES for these. for example, if Amazon SES comes back that you're over your sending quota for the day, well, stop sending messages! :) 
+
+=head2 Beatitude: Test Messages to Everyone (not just List Owners) 
+
+For some reason, the only option to send a test message to, is the list owner. That should be opened up to allow you to send a test message to anybody. 
