@@ -4,6 +4,10 @@ Please add your own Wishes.
 
 =head2 Dada Bridge
 
+=head3 Rejecting Messages based on the Date: header
+
+It may be useful to reject messages that Dada Bridge sees as too, "old", by simply reading out the Date: header and comparing it what the date is now. Sometimes, if there's problems with some part of Dada Bridge, messages queue up (perhaps for days) and once everything is cleared, you then get awash with outdated messages that go to the list all of a sudden. 
+
 =head3 Moderation of non-subscribed addresses 
 
 L<http://dadamailproject.com/support/boards/viewtopic.php?t=2751&p=10714#p10714>
