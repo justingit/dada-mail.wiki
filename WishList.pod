@@ -18,6 +18,14 @@ I<I'm using Dada mail for a small private subscription list. The logic behind th
 
 I<Perhaps this can be feature request? So that there's an option to allow messages from unsubscribed email-addresses to go to the moderator queue?>
 
+=head3 More flexibility with prepending Subject lines in discussion lists
+
+May I suggest/request that for this setting, we be allowed to specify the exact text that gets used in the subject? Eg. if we don't want the actual list name to be used but some other word instead, or perhaps we don't want the list name surrounded by [square] brackets, but by {curly} or (regular) brackets instead, or whatever.
+
+I'd certainly like to be able to specify the text that gets prefixed to the Subject field myself. Due to reasons I won't bore you with, I'd prefer to use something other than the listname in square brackets.
+
+So my vote would be for the Discussion List plugin to just have a field which is by default set to [<!-- tmpl_var list_settings.list -->] but which I can change to whatever I fancy. :)
+
 =head2 Sender Header
 
 =head3 Adding the Sender header to emails
