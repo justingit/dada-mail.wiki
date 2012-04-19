@@ -49,3 +49,20 @@ The error messages about blacklisted email addresses, going over a sending quota
 =head2 Beatitude: Test Messages to Everyone (not just List Owners) 
 
 For some reason, the only option to send a test message to, is the list owner. That should be opened up to allow you to send a test message to anybody. 
+
+=head1 Invitations
+
+=head2 Blacklist link invites?
+
+Is it possible to add a "no thanks, not now and not ever" link to an invite which would instantly add the email address to the blacklist?
+
+Sending out a few thousand invites recently it became apparent that some recipients thought they were already subscribed (even although it was clearly worded as an invite), replying with "UNSUBSCRIBE" as the subject among other things. I manually went into admin and added these to the blacklist to make sure that they wouldn't get any future invites if they happen to be on any invite list.
+
+It would be handy of I could have added to the invite, something like: -
+
+"You are currently not subscribed and will not receive regular mailings from us.
+
+You may, however, receive further invites to join our mailing list in future. If you'd rather not receive these click on this link...."
+
+with the link adding the address to the blacklist...
+
