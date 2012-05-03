@@ -52,6 +52,12 @@ For some reason, the only option to send a test message to, is the list owner. T
 
 =head1 Invitations
 
+=head2 Remember what addresses have been invited, so not to accidentally invite someone twice? 
+
+It would be nice if Dada Mail remembers who you already asked to be invited and then gave you an option not to re-invite the same address again (and again and...) - this could be optional, but enabled by default. 
+
+=head2 "Fast" Invitations - it would be nice to not have to see the "Send a List Invite" screen, but instead, just send out the invitation as it is - save a step. 
+
 =head2 Blacklist link invites?
 
 Is it possible to add a "no thanks, not now and not ever" link to an invite which would instantly add the email address to the blacklist?
