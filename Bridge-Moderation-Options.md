@@ -1,0 +1,1 @@
+I would love to have a checkbox available for authorized senders to specify whether to send moderation notices to them or not. I often have people that I want to be authorized senders to a list that I do not want to be moderators. If these two features were not married to each other it would be very helpful.
