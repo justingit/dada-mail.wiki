@@ -78,3 +78,6 @@ You may, however, receive further invites to join our mailing list in future. If
 
 with the link adding the address to the blacklist...
 
+=head2 Default HTML/Email Messages out of the Config.pm
+
+It would be nice to have these messages templated out, somehow. 
