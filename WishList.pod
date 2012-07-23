@@ -8,10 +8,13 @@ Please add your own Wishes.
 
 For sites that have a lot of mailings, loading the Tracker info can be painfully slow. This is compounded by Tracker loading every test email that was sent so that you may only be presented with data from 1 actual mailing per screen of 10 mailings. Going back several months takes forever. If there was an option to delete the data for test mailings (or other mailings that you don't need) in the display, or if Dada automatically didn't load the data from test mailings it would be hugely helpful.
 
+I<The above really shouldn't be an issue, as long as you use the option, B<Clean Up Tracker Reports> - justingit?
+
 =head3 Open & Clickthrough Rates
 
 Tracker tracks the number of opens and clicks already, and it would be a big help if it would also calculate the % of opens and clicks. Opens/Subscribers is a most helpful metric and one that I have to figure manually with the stats that are given. Total Clickthroughs/Opens and Total Clickthroughs/Total Subscribers are also very useful. If it's not too much trouble, in addition to calculating these metrics for each mailing, it would be nice to have a running average for mailings in the last month, 6 months, and year on the Tracker summary page.
 
+I<In a perfect world, this may be useful, but the stats will be skewed if there's multiple opens of a specific susbscriber -justingit>
 =head2 Dada Bridge
 
 =head3 Separation of Authorized Senders and Moderators
@@ -26,11 +29,11 @@ It may be useful to reject messages that Dada Bridge sees as too, "old", by simp
 
 L<http://dadamailproject.com/support/boards/viewtopic.php?t=2751&p=10714#p10714>
 
-I<I've used Mailman in the past, and it's behavior is that is sends a moderation request, which has the possibility to add the e-mail address to the Authorized Senders list, or to just pass it along. And off course to reject the message.>
+I've used Mailman in the past, and it's behavior is that is sends a moderation request, which has the possibility to add the e-mail address to the Authorized Senders list, or to just pass it along. And off course to reject the message.
 
-I<I'm using Dada mail for a small private subscription list. The logic behind this is that sometimes when a subscribed user sends or replies to a message on this list, they sometimes select (willingly or by accident) another account in their e-mailclient.>
+I'm using Dada mail for a small private subscription list. The logic behind this is that sometimes when a subscribed user sends or replies to a message on this list, they sometimes select (willingly or by accident) another account in their e-mail client.
 
-I<Perhaps this can be feature request? So that there's an option to allow messages from unsubscribed email-addresses to go to the moderator queue?>
+Perhaps this can be feature request? So that there's an option to allow messages from unsubscribed email-addresses to go to the moderator queue?
 
 =head3 More flexibility with prepending Subject lines in discussion lists
 
@@ -70,9 +73,13 @@ For some reason, the only option to send a test message to, is the list owner. T
 
 It would be nice if Dada Mail remembers who you already asked to be invited and then gave you an option not to re-invite the same address again (and again and...) - this could be optional, but enabled by default. 
 
+B<Part of Dada Mail, as of v5.1.0 - justingit>
+
 =head2 "Fast" Invitations
 
 it would be nice to not have to see the "Send a List Invite" screen, but instead, just send out the invitation as it is - save a step. 
+
+B<as of v5.1.0, the invite message is hidden, unless you want to reveal and customize it - justingit>
 
 =head2 Blacklist link invites?
 
@@ -91,3 +98,5 @@ with the link adding the address to the blacklist...
 =head2 Default HTML/Email Messages out of the Config.pm
 
 It would be nice to have these messages templated out, somehow. 
+
+I<...which ones, specifically, or ALL of the? If it's all of them, can you suggest a mechanism to do that? - justingit>
