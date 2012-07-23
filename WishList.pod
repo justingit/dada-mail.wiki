@@ -8,7 +8,7 @@ Please add your own Wishes.
 
 For sites that have a lot of mailings, loading the Tracker info can be painfully slow. This is compounded by Tracker loading every test email that was sent so that you may only be presented with data from 1 actual mailing per screen of 10 mailings. Going back several months takes forever. If there was an option to delete the data for test mailings (or other mailings that you don't need) in the display, or if Dada automatically didn't load the data from test mailings it would be hugely helpful.
 
-I<The above really shouldn't be an issue, as long as you use the option, B<Clean Up Tracker Reports> - justingit?
+I<The above really shouldn't be an issue, as long as you use the option, B<Clean Up Tracker Reports> - justingit>
 
 =head3 Open & Clickthrough Rates
 
