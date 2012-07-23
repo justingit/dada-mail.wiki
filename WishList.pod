@@ -15,6 +15,7 @@ I<The above really shouldn't be an issue, as long as you use the option, B<Clean
 Tracker tracks the number of opens and clicks already, and it would be a big help if it would also calculate the % of opens and clicks. Opens/Subscribers is a most helpful metric and one that I have to figure manually with the stats that are given. Total Clickthroughs/Opens and Total Clickthroughs/Total Subscribers are also very useful. If it's not too much trouble, in addition to calculating these metrics for each mailing, it would be nice to have a running average for mailings in the last month, 6 months, and year on the Tracker summary page.
 
 I<In a perfect world, this may be useful, but the stats will be skewed if there's multiple opens of a specific susbscriber -justingit>
+
 =head2 Dada Bridge
 
 =head3 Separation of Authorized Senders and Moderators
