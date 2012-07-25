@@ -101,3 +101,11 @@ with the link adding the address to the blacklist...
 It would be nice to have these messages templated out, somehow. 
 
 I<...which ones, specifically, or ALL of the? If it's all of them, can you suggest a mechanism to do that? - justingit>
+
+=head2 Beatitude (Scheduled Mailings)
+
+=head3 24 hour clock
+
+For people living outside the few countries that can't understand 24 hour clocks (USA, México, Colombia, etc), it'd be nice to have an option to use a 24 hour clock (00-23).
+
+I wouldn't mind having to manually edit .dada_config in order to use it
