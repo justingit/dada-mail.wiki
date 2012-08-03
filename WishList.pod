@@ -109,3 +109,7 @@ I<...which ones, specifically, or ALL of the? If it's all of them, can you sugge
 For people living outside the few countries that can't understand 24 hour clocks (USA, México, Colombia, etc), it'd be nice to have an option to use a 24 hour clock (00-23).
 
 I wouldn't mind having to manually edit .dada_config in order to use it
+
+=head2 Subscriber list
+
+The ability to sort the subscriber list by Profile fields (e.g. first_name, last_name) is useful, but currently it is case-sensitive, so that those who enter their names all in lower case come at the end of the list, which is confusing, would it be possible to have the sorting case-insensitive? TIA. Sandy-J
