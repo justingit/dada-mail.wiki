@@ -1,1 +1,2 @@
 Being able to sort the subscriber list by profile fields (e.g. first_name, last_name) is very useful, but currently the sorting is case-sensitive, so that people who enter their names in lower case come at the end of the list, which is confusing. Could the sorting be made case-insensitive? TIA.
+Sandy J.
