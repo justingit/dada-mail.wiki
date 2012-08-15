@@ -44,6 +44,112 @@ I'd certainly like to be able to specify the text that gets prefixed to the Subj
 
 So my vote would be for the Discussion List plugin to just have a field which is by default set to [<!-- tmpl_var list_settings.list -->] but which I can change to whatever I fancy. :)
 
+=head3 PGP Support
+
+I<The below is from an email from a subscriber of Dada Mail List:>
+
+	Yes, that's right.  OpenPGP provides two main functions with email:
+	encrypting and signing.
+
+	Encrypting is obvious, concealing the message or file contents from
+	everyone except those to whom the message was encrypted (or anyone
+	with the symmetric session key).  Messages are encrypted with public
+	keys and decrypted by each recipient with their private key.  Well,
+	technically messages are encrypted with a symmetric cipher and
+	protected with a single use passphrase (the session key), then that
+	session key is encrypted with the public keys of each recipient.  When
+	a recipient receives an encrypted message their OpenPGP software
+	(usually GPG or PGP) decrypts the session key component using their
+	private key and passphrase and uses the session key to decrypt the
+	message.
+
+	Signing uses the private key to produce a digital hash (e.g. SHA256 or
+	SHA512) of the message or files.  Recipients of signed messages then
+	use the sender's public key to verify that the message was actually
+	signed by the sender.  If it was the signature is then determined to
+	be either a good signature or a bad signature.  A good signature
+	indicates that the message has not been modified in transit.  A bad
+	signature indicates that either something went wrong during the
+	signing process or that the message was modified in some way.  If the
+	message in the sender's outbox or sent folder is good, but the
+	recipient receives a bad signature then something (or worse, someone)
+	has modified the message.
+
+	If you reply, you're more than welcome to baby-step me on this
+	topic, I'm dim on a lot of things in life :)
+
+	OpenPGP supports two methods for signing and/or encrypting messages:
+	PGP/in-line and PGP/MIME.
+
+	PGP/in-line has the advantage of working with almost anything, but it
+	fills the message with base64 encoded text.  It also frequently breaks
+	extended character sets when used with signatures, but not encryption.
+	This can be a real problem when corresponding with users from northern
+	and eastern Europe or Asia, who use those character sets in their
+	names.  Also, the visible presence of base64 encoded data can confuse
+	some users.  Furthermore, PGP/in-line will only encrypt or sign the
+	body of the message and not any attachments.
+
+	PGP/MIME works with any supported character set and takes advantage of
+	the other features of MIME.  It also uses the base64 encoding, but
+	encases it in MIME wrappers to keep that out of most users' faces and
+	to use them with other multi-part MIME components.  A message
+	encrypted or signed using PGP/MIME will affect the message body and
+	any attachments sent at the time it was sent.  It does not sign the
+	headers or other attachments (e.g. footers) appended after the message
+	leaves the mail client.
+
+	When this message is sent it will be sent with a PGP/MIME signature
+	and a copy of my public key.  You will be able to view the message
+	source and see the PGP/MIME structure to see what I mean.
+
+	The OpenPGP RFC has full details on how it works and section 6
+	discusses the base64 encoding and MIME support:
+
+	https://tools.ietf.org/html/rfc4880
+
+	MIME itself is covered in RFCs 2045, 2046, 2047, 2048 and 2049:
+
+	https://tools.ietf.org/html/rfc2045
+	https://tools.ietf.org/html/rfc2046
+	https://tools.ietf.org/html/rfc2047
+	https://tools.ietf.org/html/rfc2048
+	https://tools.ietf.org/html/rfc2049
+
+	What's happening with Dada Mail is that it supports enough of MIME to
+	recognise that a PGP/MIME component is a MIME component (systems that
+	don't will treat the PGP/MIME signature as an attachment).  So you're
+	already part of the way there.  The problem is that the list footer
+	message appended to every post to any list, is written to the bottom
+	of the message body instead of attached as another MIME component.  By
+	doing this the PGP/MIME signature will *always* read as a bad
+	signature because the message has been modified in transit (by Dada
+	Mail).
+
+	If that footer were attached in MIME format instead of rewriting the
+	message body, the PGP/MIME signatures would be preserved and the
+	messages should be verified correctly, as would any attachments.  Mail
+	clients which support MIME (i.e. most of them, including text based
+	ones like Mutt and Elm) should still display the footer seamlessly
+	beneath the message.
+
+	By the way, one of the reasons I'm concerned about this for the
+	particular organisation using Dada Mail is that it is a political
+	party and my country, Australia, has a bit of a history with faked
+	email scandals.  The biggest one being the OzCar Affair in 2009:
+
+	https://en.wikipedia.org/wiki/Utegate
+
+	There was another one last year which I blogged about and I think you
+	can probably guess what my recommended solution was:
+
+	http://www.adversary.org/wp/?p=432
+
+
+Pretty interesting stuff!
+
+
+
 =head2 Sender Header
 
 =head3 Adding the Sender header to emails
