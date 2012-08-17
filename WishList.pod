@@ -219,3 +219,7 @@ I wouldn't mind having to manually edit .dada_config in order to use it
 =head2 Subscriber list
 
 The ability to sort the subscriber list by Profile fields (e.g. first_name, last_name) is useful, but currently it is case-sensitive, so that those who enter their names all in lower case come at the end of the list, which is confusing, would it be possible to have the sorting case-insensitive? TIA. Sandy-J
+
+=head2 Subscriber field data editing by list owner
+
+Would like the addition of a parameter selectable by the DADA Administrator to allow List Owners to edit Profile Field content data. The Admin should know whether the member listings are compatible enough to allow this.
