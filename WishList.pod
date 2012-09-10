@@ -148,7 +148,9 @@ I<The below is from an email from a subscriber of Dada Mail List:>
 
 Pretty interesting stuff!
 
+=head3 Strip out ALL attachments
 
+Currently, you have to list the MIME types you'd like removed. Perhaps a simple, "remove everything!" would be helpful
 
 =head2 Sender Header
 
