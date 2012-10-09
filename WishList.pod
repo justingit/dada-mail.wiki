@@ -229,3 +229,7 @@ Would like the addition of a parameter selectable by the DADA Administrator to a
 =head2 Time Zone Tweaking
 
 Dates and Times shown are server-centric, and if you live in a different part of the world, they're not very useful when figuring out when you've sent something. 
+
+=head2 Amazon SES
+
+Amazon SES is just plain too hard to set up. It's all over the place. 
