@@ -236,4 +236,6 @@ Amazon SES is just plain too hard to set up. It's all over the place.
 
 =head2 STARTTLS
 
-It'd be nice to have an option to use STARTTLS (which usually works on ports 25 and 587) besides plain SSL on port 465 which is slowly being deprecated.
+It'd be nice to have an option in B<SMTP Options> to use STARTTLS (which usually works on ports 25 and 587) besides plain SSL on port 465 which is slowly being deprecated.
+
+STARTTLS should be mutually exclusive with SSL (maybe 3 radio buttons: NO ENCRYPTION / SSL / STARTTLS)
