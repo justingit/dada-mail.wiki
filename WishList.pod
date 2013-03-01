@@ -2,6 +2,18 @@
 
 Please add your own Wishes. 
 
+=head2 Subscription Management
+
+=head3 Reasons for Unsubscribing
+
+It would useful if unsubscribers had the option to tell us why they're unsubscribing. I just unsubscribed from a mailing list that uses PHPList, and this list had an optional "Tell us the reason you're unsubscribing" box. That reminded me of how often I've wished I'd known the reasons behind unsubscriptions from the Dada Mail lists I manage.
+
+=head3 Move Subscribers to a Different List
+
+What I'd mostly like this for is when an address is bouncing. If we could move that subscriber to a temporary, "bouncing" list until we get an updated address, we wouldn't have to delete and re-enter all the data saved with that subscription. While this feature might not be that useful for large, impersonal lists, it would be useful for smaller lists of subscribers who know the list owner and will want to continue receiving list email. (I know about the bounce plugin, but this would work differently.)
+
+Some people might have other reasons for wanting to move subscribers from one list to another at times.
+
 =head2 Tracker
 
 =head3 Delete Mailings and/or Don't Load Test Mailings
