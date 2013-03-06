@@ -18,7 +18,9 @@ I'm thinking in particular storing a date in the format YYYYMMDD in a profile fi
 
 It would useful if unsubscribers had the option to tell us why they're unsubscribing. I just unsubscribed from a mailing list that uses PHPList, and this list had an optional "Tell us the reason you're unsubscribing" box. That reminded me of how often I've wished I'd known the reasons behind unsubscriptions from the Dada Mail lists I manage.
 
-=head3 Move Subscribers to a Different List
+=head3 Move Subscribers to a Different List - Added!
+
+I<This feature is currently a part of Dada Mail - since at least version 6 - there is a pref to either unsubscribe the bouncing address, or move them to a "bouncing" sublist - the latter being the default.>
 
 What I'd mostly like this for is when an address is bouncing. If we could move that subscriber to a temporary, "bouncing" list until we get an updated address, we wouldn't have to delete and re-enter all the data saved with that subscription. While this feature might not be that useful for large, impersonal lists, it would be useful for smaller lists of subscribers who know the list owner and will want to continue receiving list email. (I know about the bounce plugin, but this would work differently.)
 
