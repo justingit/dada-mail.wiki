@@ -2,6 +2,16 @@
 
 Please add your own Wishes. 
 
+=head2 Send a List message
+
+=head3 Add Operators for Partial Mailing List Sending
+
+L<Related Forum Topic|http://dadamailproject.com/support/boards/viewtopic.php?f=9&t=3722>
+
+It'd be good to have numeric operators (Is Less Than / Is Greater Than) added to the existing operators for partial mailing list sending. That way simple date filtering can be done to send mail only to a certain age group (calculations on a DoB field), for example.
+
+I'm thinking in particular storing a date in the format YYYYMMDD in a profile field, which would allow simple date calculations.
+
 =head2 Subscription Management
 
 =head3 Reasons for Unsubscribing
