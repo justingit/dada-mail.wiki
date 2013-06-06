@@ -18,27 +18,7 @@ I'm thinking in particular storing a date in the format YYYYMMDD in a profile fi
 
 It would useful if unsubscribers had the option to tell us why they're unsubscribing. I just unsubscribed from a mailing list that uses PHPList, and this list had an optional "Tell us the reason you're unsubscribing" box. That reminded me of how often I've wished I'd known the reasons behind unsubscriptions from the Dada Mail lists I manage.
 
-=head3 Move Subscribers to a Different List - Added!
 
-I<This feature is currently a part of Dada Mail - since at least version 6 - there is a pref to either unsubscribe the bouncing address, or move them to a "bouncing" sublist - the latter being the default.>
-
-What I'd mostly like this for is when an address is bouncing. If we could move that subscriber to a temporary, "bouncing" list until we get an updated address, we wouldn't have to delete and re-enter all the data saved with that subscription. While this feature might not be that useful for large, impersonal lists, it would be useful for smaller lists of subscribers who know the list owner and will want to continue receiving list email. (I know about the bounce plugin, but this would work differently.)
-
-Some people might have other reasons for wanting to move subscribers from one list to another at times.
-
-=head2 Tracker
-
-=head3 Delete Mailings and/or Don't Load Test Mailings
-
-For sites that have a lot of mailings, loading the Tracker info can be painfully slow. This is compounded by Tracker loading every test email that was sent so that you may only be presented with data from 1 actual mailing per screen of 10 mailings. Going back several months takes forever. If there was an option to delete the data for test mailings (or other mailings that you don't need) in the display, or if Dada automatically didn't load the data from test mailings it would be hugely helpful.
-
-I<The above really shouldn't be an issue, as long as you use the option, B<Clean Up Tracker Reports> - justingit>
-
-=head3 Open & Clickthrough Rates
-
-Tracker tracks the number of opens and clicks already, and it would be a big help if it would also calculate the % of opens and clicks. Opens/Subscribers is a most helpful metric and one that I have to figure manually with the stats that are given. Total Clickthroughs/Opens and Total Clickthroughs/Total Subscribers are also very useful. If it's not too much trouble, in addition to calculating these metrics for each mailing, it would be nice to have a running average for mailings in the last month, 6 months, and year on the Tracker summary page.
-
-I<In a perfect world, this may be useful, but the stats will be skewed if there's multiple opens of a specific susbscriber -justingit>
 
 =head2 Dada Bridge
 
@@ -202,11 +182,7 @@ For some reason, the only option to send a test message to, is the list owner. T
 
 =head1 Invitations
 
-=head2 Remember what addresses have been invited, so not to accidentally invite someone twice? 
 
-It would be nice if Dada Mail remembers who you already asked to be invited and then gave you an option not to re-invite the same address again (and again and...) - this could be optional, but enabled by default. 
-
-B<Part of Dada Mail, as of v5.1.0 - justingit>
 
 =head2 "Fast" Invitations
 
@@ -253,10 +229,6 @@ Would like the addition of a parameter selectable by the DADA Administrator to a
 =head2 Time Zone Tweaking
 
 Dates and Times shown are server-centric, and if you live in a different part of the world, they're not very useful when figuring out when you've sent something. 
-
-=head2 Amazon SES
-
-Amazon SES is just plain too hard to set up. It's all over the place.
 
 =head2 STARTTLS
 
