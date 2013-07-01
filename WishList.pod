@@ -235,3 +235,7 @@ Dates and Times shown are server-centric, and if you live in a different part of
 It'd be nice to have an option in B<SMTP Options> to use STARTTLS (which usually works on ports 25 and 587) besides plain SSL on port 465 which is slowly being deprecated.
 
 STARTTLS should be mutually exclusive with SSL (maybe 3 radio buttons: NO ENCRYPTION / SSL / STARTTLS)
+
+=head2 Membership charts
+
+I'd like to be able to suppress the charts in the Membership views, particularly on the Recent Activity page, where the chart preceeds the text and takes up a lot of screen space. The charts aren't really of any use to me or the other list administrators in my particular application of Dada Mail.
