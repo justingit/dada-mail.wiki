@@ -2,7 +2,11 @@
 
 Please add your own Wishes. 
 
+=head2 Logs
 
+=head3 Starting New Log Files Periodically
+
+Log files on active lists become extremely large (hundreds of MB or more, sometimes exceeding the host's memory limits for a hosting account). An option in the admin dashboard to automatically create a new log file and save the old one with the date appended every XXX days/weeks/months would be helpful in keeping the file size manageable. Ideally, this would come with the ability to search both the current log and any older logs in the Logs area of the dashboard, as well as offering the option to purge/delete old logs.
 
 =head2 Send a List message
 
