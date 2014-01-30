@@ -36,7 +36,9 @@ It would useful if unsubscribers had the option to tell us why they're unsubscri
 
 =head3 Separation of Authorized Senders and Moderators
 
-Currently Bridge ties authorized sender status to moderator status. It would be helpful to be able to separate the two functions so that not all authorized senders have to moderate messages. 
+I<Currently Bridge ties authorized sender status to moderator status. It would be helpful to be able to separate the two functions so that not all authorized senders have to moderate messages.>
+
+As of v6.8.0 - this should be done!
 
 =head3 Rejecting Messages based on the Date: header
 
