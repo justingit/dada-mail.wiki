@@ -226,6 +226,10 @@ I<...which ones, specifically, or ALL of the? If it's all of them, can you sugge
 
 =head2 Beatitude (Scheduled Mailings)
 
+=head3 Append Subject Line For Test Mailings With *Proof* and Mailing Date
+
+When setting up scheduled mailings, test emails are often sent to the list owner and other interested parties to check everything before the mailing goes live. It would be great if those test emails automatically had the subject line appended with *Proof* and the date the mailing is scheduled to go out (or perhaps let the data appended be an option the list owner can set). Putting that in manually for testing risks forgetting to take it out for the live mailing.
+
 =head3 24 hour clock
 
 For people living outside the few countries that can't understand 24 hour clocks (USA, México, Colombia, etc), it'd be nice to have an option to use a 24 hour clock (00-23).
