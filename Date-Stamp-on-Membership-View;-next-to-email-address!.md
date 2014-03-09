@@ -1,1 +1,0 @@
-On Membership View it’ll be very helpful to see the Date when Members subscribed or Unsubscribed/Black Listed instead of clicking on each member’s email address to find out detail info. It will also be very helpful to filter out old or new members by date for marketing or updating old members.
