@@ -2,6 +2,12 @@
 
 Please add your own Wishes. 
 
+=head2 Tracker
+
+=head3 Summary Page
+
+It would be useful to have the tracker summary page display unique opens instead of total opens since that is the more commonly needed statistic. (If it could also display the % for opens on that page, that would be helpful, but that might be a space issue.)
+
 =head2 Logs
 
 =head3 Starting New Log Files Periodically
