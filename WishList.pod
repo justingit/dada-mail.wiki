@@ -244,7 +244,9 @@ I wouldn't mind having to manually edit .dada_config in order to use it
 
 =head2 Subscriber field data editing by list owner
 
-Would like the addition of a parameter selectable by the DADA Administrator to allow List Owners to edit Profile Field content data. The Admin should know whether the member listings are compatible enough to allow this.
+I<Would like the addition of a parameter selectable by the DADA Administrator to allow List Owners to edit Profile Field content data. The Admin should know whether the member listings are compatible enough to allow this.>
+
+B<In v7 and above, look for the option, I< Allow Profile Field Editing > in, I<Membership - Options>>
 
 =head2 Time Zone Tweaking
 
