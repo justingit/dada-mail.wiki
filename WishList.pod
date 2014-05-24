@@ -228,7 +228,7 @@ with the link adding the address to the blacklist...
 
 It would be nice to have these messages templated out, somehow. 
 
-I<...which ones, specifically, or ALL of the? If it's all of them, can you suggest a mechanism to do that? - justingit>
+I<This should be all set in v7.0.0 and above!>
 
 =head2 Beatitude (Scheduled Mailings)
 
