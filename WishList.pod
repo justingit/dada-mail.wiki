@@ -38,7 +38,7 @@ It would useful if unsubscribers had the option to tell us why they're unsubscri
 
 
 
-=head2 Dada Bridge
+=head2 Bridge
 
 =head3 Separation of Authorized Senders and Moderators
 
@@ -175,6 +175,14 @@ Pretty interesting stuff!
 =head3 Strip out ALL attachments
 
 Currently, you have to list the MIME types you'd like removed. Perhaps a simple, "remove everything!" would be helpful
+
+=head3 Template tags for sender of message
+
+Template tags are used for the reciever of a message, but perhaps a set could be used, for the sender as well. 
+
+    <!-- tmpl_var sender_subscriber.email -->
+
+Yadda yadda. 
 
 =head2 Sender Header
 
