@@ -1,6 +1,11 @@
 =head1 Dada Mail Wishlist!
 
 Please add your own Wishes. 
+=head2 Password Protect Directories
+
+=head3 Emails Should Not Be Case Sensitive
+
+When inputting an email and password to access a password-protected directory, the login fails if the email is not all lowercase. It would be more user-friendly if emails were case insensitive.
 
 =head2 Tracker
 
