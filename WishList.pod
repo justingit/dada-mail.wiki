@@ -20,7 +20,7 @@ It would be useful to have the tracker summary page display unique opens instead
 
 Log files on active lists become extremely large (hundreds of MB or more, sometimes exceeding the host's memory limits for a hosting account). An option in the admin dashboard to automatically create a new log file and save the old one with the date appended every XXX days/weeks/months would be helpful in keeping the file size manageable. Ideally, this would come with the ability to search both the current log and any older logs in the Logs area of the dashboard, as well as offering the option to purge/delete old logs.
 
-=head2 Send a List message
+=head2 Mass Mailing
 
 =head3 Add Operators for Partial Mailing List Sending
 
@@ -29,6 +29,13 @@ L<Related Forum Topic|http://dadamailproject.com/support/boards/viewtopic.php?f=
 It'd be good to have numeric operators (Is Less Than / Is Greater Than) added to the existing operators for partial mailing list sending. That way simple date filtering can be done to send mail only to a certain age group (calculations on a DoB field), for example.
 
 I'm thinking in particular storing a date in the format YYYYMMDD in a profile field, which would allow simple date calculations.
+
+=head3 Make sure the temp subscription list for a mass mailing is fresh 
+
+I<(this could almost be seen as a bug)> 
+
+We sometimes keep the emails in the list in queue so that all the emails will go, one after the other.
+But if the users unsubscribe in between, they are still receiving the pending emails. I guess the Dada mail is actually taking the subscriber list for the first email and using the same list for sending the rest of the emails.
 
 =head2 Message Archives
 
