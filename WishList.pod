@@ -3,6 +3,7 @@
 Please add your own Wishes. 
 
 =head3 Membership records using specific profile field as primary key, not email address and the allow mass update of membership records
+
 I hope I am going to explain this properly...
 We run an offline partner database and it would be very useful to be able not have the email address as the primary source of reference for partners in the database. An example is in PHPList, you can create a profile field (which in Dada Mail's case would need to be to be set NOT to display on the sign up form) where I can store additional data that identifies a partner like a partner ID. Now if I have a batch of partners who have updated their details including email address (again this is an offline database) I upload a CSV and use the partner ID as the primary key for reference. This way I can update all details for which there are profile fields including email addresses. Dadamail seems to use the email address as the primary reference so if I want to update a number of email addresses I have to search for each individually and change. I realise this means that the membership email can be changed without interaction from the person owning the emailing address, but it would would then also be useful to be able to send a confirmation email to the recipient on the new email address to verify that that change is authorised, before the data is finally updated on the database, similar to an invite and confirm scenario.
 
