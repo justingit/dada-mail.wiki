@@ -66,12 +66,6 @@ It would useful if unsubscribers had the option to tell us why they're unsubscri
 
 Because announce only lists often have emails being sent to the list sent from off-domain addresses, DMARC is triggered. For discussion lists we can enable P.P. mode to circumvent the problem, but not for announce only lists. Emails from off-domain are getting lots of bounces. It would be very helpful to have P.P. mode available for announce only lists, and it would be fantastic if we could have template tags (mentioned below) for the sender's name & email so that we could have that display at the top of each message to make it clear who the message is from. If there was also an option in the settings to choose the "reply to" address to be the sender email instead of the list email, that would be even better.
 
-=head3 Separation of Authorized Senders and Moderators
-
-I<Currently Bridge ties authorized sender status to moderator status. It would be helpful to be able to separate the two functions so that not all authorized senders have to moderate messages.>
-
-As of v6.8.0 - this should be done!
-
 =head3 Rejecting Messages based on the Date: header
 
 It may be useful to reject messages that Dada Bridge sees as too, "old", by simply reading out the Date: header and comparing it what the date is now. Sometimes, if there's problems with some part of Dada Bridge, messages queue up (perhaps for days) and once everything is cleared, you then get awash with outdated messages that go to the list all of a sudden. 
@@ -258,23 +252,7 @@ You may, however, receive further invites to join our mailing list in future. If
 
 with the link adding the address to the blacklist...
 
-=head2 Default HTML/Email Messages out of the Config.pm
 
-It would be nice to have these messages templated out, somehow. 
-
-I<This should be all set in v7.0.0 and above!>
-
-=head2 Beatitude (Scheduled Mailings)
-
-=head3 Append Subject Line For Test Mailings With *Proof* and Mailing Date
-
-When setting up scheduled mailings, test emails are often sent to the list owner and other interested parties to check everything before the mailing goes live. It would be great if those test emails automatically had the subject line appended with *Proof* and the date the mailing is scheduled to go out (or perhaps let the data appended be an option the list owner can set). Putting that in manually for testing risks forgetting to take it out for the live mailing.
-
-=head3 24 hour clock
-
-For people living outside the few countries that can't understand 24 hour clocks (USA, México, Colombia, etc), it'd be nice to have an option to use a 24 hour clock (00-23).
-
-I wouldn't mind having to manually edit .dada_config in order to use it
 
 =head2 Subscriber field data editing by list owner
 
