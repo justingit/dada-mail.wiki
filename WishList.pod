@@ -2,6 +2,10 @@
 
 Please add your own Wishes. 
 
+=head2 Multiple Autoresponders
+
+Dada has almost all of the major features found in commercial mailing solutions, but one of the few that is missing is the ability to set up multiple autoresponse emails with dates scheduled for sending based on the date subscribed (IE send immediately, send on day 1, send on day 5, etc.). That would be very helpful for automated mailings that are sent to each new subscriber over a course of days or weeks after subscribing.
+
 =head2 Fallback Value for Template Tag
 
 The fallback value for a given field is applied to all lists. If the fallback value could be a variable that is set either per list or per mailing, it would be more useful for lists that need to use different values from other lists on the same installation.
