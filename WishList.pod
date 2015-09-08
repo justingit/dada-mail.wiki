@@ -8,7 +8,7 @@ Dada has almost all of the major features found in commercial mailing solutions,
 
 =head2 Fallback Value for Template Tag
 
-S<The fallback value for a given field is applied to all lists. If the fallback value could be a variable that is set either per list or per mailing, it would be more useful for lists that need to use different values from other lists on the same installation.>
+I<The fallback value for a given field is applied to all lists. If the fallback value could be a variable that is set either per list or per mailing, it would be more useful for lists that need to use different values from other lists on the same installation.>
 
 Try this: instead of setting up a Fallback variable at all, set a default value in the tempalte tag, itself: 
 
