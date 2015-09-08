@@ -2,6 +2,15 @@
 
 Please add your own Wishes. 
 
+=head2 Copy List Settings from one list to another/many/all
+
+When a new list is created, there is the option to clone the settings of another list. Once a list is created, there seems to be no way to clone/copy things, such as email message templates, from one list to another.
+
+For example, if I go to the Email Message Templates page for one list and go through the various templates and make numerous changes which I would also like to make to numerous other mailing lists, the only way I can see to do this is to copy the code from each template area, switch to the other list, and paste the code into the same area.
+
+It would be handy to have the ability at any time to clone the Email Message Templates from one list to another, so numerous list settings could be changed with little time and effort in multiple lists.
+
+
 =head2 Multiple Autoresponders
 
 Dada has almost all of the major features found in commercial mailing solutions, but one of the few that is missing is the ability to set up multiple autoresponse emails with dates scheduled for sending based on the date subscribed (IE send immediately, send on day 1, send on day 5, etc.). That would be very helpful for automated mailings that are sent to each new subscriber over a course of days or weeks after subscribing.
