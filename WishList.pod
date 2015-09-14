@@ -82,6 +82,13 @@ It would useful if unsubscribers had the option to tell us why they're unsubscri
 
 =head2 Bridge
 
+=head3 Access the original poster in via the templating system. 
+
+Just being able to refer to the original poster via a template tag would be a good idea, like this: 
+
+   (originally posted by <!-- tmpl_var original_poster --> )
+
+
 =head3 Use P.P. mode for Announce Only Lists
 
 Because announce only lists often have emails being sent to the list sent from off-domain addresses, DMARC is triggered. For discussion lists we can enable P.P. mode to circumvent the problem, but not for announce only lists. Emails from off-domain are getting lots of bounces. It would be very helpful to have P.P. mode available for announce only lists, and it would be fantastic if we could have template tags (mentioned below) for the sender's name & email so that we could have that display at the top of each message to make it clear who the message is from. If there was also an option in the settings to choose the "reply to" address to be the sender email instead of the list email, that would be even better.
