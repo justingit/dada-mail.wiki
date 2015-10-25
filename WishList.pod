@@ -2,6 +2,10 @@
 
 Please add your own Wishes. 
 
+=head2 Resend Previous Mass Mailings to individual addresses easily 
+
+it would be nice, as a trouble-shooting method and also as a service feature - when a member calls me to complain that they didn't get an issue, if there was a process to this effect: I could immediately view a member record in Membership, and then tick the left-hand box beside their record, and then have a button to click on to trigger "re-send a newsletter" or "re-send last newsletter" - maybe it displays the archives, and lets me click on the one to re-send, or tick a check box beside multiple issues, and then send each issue again to that subscriber - would be useful functionality. I expect I could then get a verbal "yeah" or "nope" from him in a few seconds, and then go on to help the member to debug (trash? spam bin?, email changed? etc.)...<shrug> 
+
 =head2 Copy List Settings from one list to another/many/all
 
 When a new list is created, there is the option to clone the settings of another list. Once a list is created, there seems to be no way to clone/copy things, such as email message templates, from one list to another.
