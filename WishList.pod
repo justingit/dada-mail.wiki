@@ -43,6 +43,10 @@ When inputting an email and password to access a password-protected directory, t
 
 =head2 Tracker
 
+=head3 Email Tracker Summary of Mass Mailing to List Owner
+
+Emailing a summary of the tracker stats for each mailing (after 4-8 hours or so - preferably let the list owner set the time) including the number of bounces, opens, clickthroughs, and the other few items summed up at the top of the tracker page would be incredibly helpful. It would give an idea of performance, but more importantly, it would alert the list owner to any potential problems with the mailing such as excessive bounces due to ISP blocking.
+
 =head3 Summary Page
 
 It would be useful to have the tracker summary page display unique opens instead of total opens since that is the more commonly needed statistic. (If it could also display the % for opens on that page, that would be helpful, but that might be a space issue.)
