@@ -1,1 +1,0 @@
-some isp provide multiple smtp accounts with each of them have a limit on emails sent. it is not good to creat multiple lists to which each list use a smtp account to sent, so it is better to enable sending via multiple smtp account on a single list.
