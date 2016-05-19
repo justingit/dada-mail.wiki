@@ -2,6 +2,12 @@
 
 Please add your own Wishes. 
 
+=head2 Bounce Handler
+
+=head3 Partial Purge of Bounce Scores
+
+In the cases where an email provider blocks a mail server, there are high hard bounce counts for emails from the blocked provider for the period that the server is blocked. It would be helpful to be able to filter the Erase Bounce Scorecard to only include certain domains so that the entire scorecard doesn't have to be erased just to get rid of the counts for the email addresses from the provider that was temporarily blocking the mail server.
+
 =head2 Resend Previous Mass Mailings to individual addresses easily 
 
 it would be nice, as a trouble-shooting method and also as a service feature - when a member calls me to complain that they didn't get an issue, if there was a process to this effect: I could immediately view a member record in Membership, and then tick the left-hand box beside their record, and then have a button to click on to trigger "re-send a newsletter" or "re-send last newsletter" - maybe it displays the archives, and lets me click on the one to re-send, or tick a check box beside multiple issues, and then send each issue again to that subscriber - would be useful functionality. I expect I could then get a verbal "yeah" or "nope" from him in a few seconds, and then go on to help the member to debug (trash? spam bin?, email changed? etc.)...<shrug> 
