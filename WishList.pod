@@ -245,6 +245,10 @@ Template tags are used for the reciever of a message, but perhaps a set could be
 
 Yadda yadda. 
 
+=head3 Ability to reply to the sender or the mailing list
+
+9.4.1 allows for mailing list replies to go to either the original sender or the whole list, and an additional option that would allow the responder to chose to reply to either would be useful. Unsure as the best way to engineer this setting- perhaps an option to have the original sender is included as a CC in postings?
+
 =head2 Sender Header
 
 =head3 Adding the Sender header to emails
