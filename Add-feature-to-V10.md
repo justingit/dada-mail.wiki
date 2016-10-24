@@ -1,0 +1,2 @@
+I don't know if you can do this, the html for the theme templates are confusing, in "appearance -> email themes"
+add a "editor" type of thing that would allow you to create a new template, then add background image, color or what ever, then save it so all that code in the html file does not get goofed up
