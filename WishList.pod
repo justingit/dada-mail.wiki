@@ -12,26 +12,11 @@ In the cases where an email provider blocks a mail server, there are high hard b
 
 it would be nice, as a trouble-shooting method and also as a service feature - when a member calls me to complain that they didn't get an issue, if there was a process to this effect: I could immediately view a member record in Membership, and then tick the left-hand box beside their record, and then have a button to click on to trigger "re-send a newsletter" or "re-send last newsletter" - maybe it displays the archives, and lets me click on the one to re-send, or tick a check box beside multiple issues, and then send each issue again to that subscriber - would be useful functionality. I expect I could then get a verbal "yeah" or "nope" from him in a few seconds, and then go on to help the member to debug (trash? spam bin?, email changed? etc.)...<shrug> 
 
-=head2 Copy List Settings from one list to another/many/all
-
-When a new list is created, there is the option to clone the settings of another list. Once a list is created, there seems to be no way to clone/copy things, such as email message templates, from one list to another.
-
-For example, if I go to the Email Message Templates page for one list and go through the various templates and make numerous changes which I would also like to make to numerous other mailing lists, the only way I can see to do this is to copy the code from each template area, switch to the other list, and paste the code into the same area.
-
-It would be handy to have the ability at any time to clone the Email Message Templates from one list to another, so numerous list settings could be changed with little time and effort in multiple lists.
 
 
 =head2 Multiple Autoresponders
 
 Dada has almost all of the major features found in commercial mailing solutions, but one of the few that is missing is the ability to set up multiple autoresponse emails with dates scheduled for sending based on the date subscribed (IE send immediately, send on day 1, send on day 5, etc.). That would be very helpful for automated mailings that are sent to each new subscriber over a course of days or weeks after subscribing.
-
-=head2 Fallback Value for Template Tag
-
-I<The fallback value for a given field is applied to all lists. If the fallback value could be a variable that is set either per list or per mailing, it would be more useful for lists that need to use different values from other lists on the same installation.>
-
-Try this: instead of setting up a Fallback variable at all, set a default value in the tempalte tag, itself: 
-
-    <!-- tmpl_var subscribe.first_name default="Your Default Here" -->
 
 
 =head2 Updating membership records
@@ -319,11 +304,6 @@ STARTTLS should be mutually exclusive with SSL (maybe 3 radio buttons: NO ENCRYP
 
 I'd like to be able to suppress the charts in the Membership views, particularly on the Recent Activity page, where the chart preceeds the text and takes up a lot of screen space. The charts aren't really of any use to me or the other list administrators in my particular application of Dada Mail.
 
-
-=head2 Integration w/StopForumSpam
-
-Added in v9.5.0: 
-L<http://dadamailproject.com/d/changes_9_x.pod.html#StopForumSpam-Integration>
 
 =head2 User variables available in thank you email
 
