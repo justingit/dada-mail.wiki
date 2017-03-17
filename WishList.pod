@@ -65,6 +65,11 @@ I<(this could almost be seen as a bug)>
 We sometimes keep the emails in the list in queue so that all the emails will go, one after the other.
 But if the users unsubscribe in between, they are still receiving the pending emails. I guess the Dada mail is actually taking the subscriber list for the first email and using the same list for sending the rest of the emails.
 
+=head3 Enable Scheduling by Time Zone
+
+MailChimp and other commercial mailing list providers let you schedule messages for delivery at a designated time in the I<recipient's> time zone. I'd love to be able to say, "Everyone gets this message when it's 9:30 a.m. in their respective time zone, regardless of what time it is in mine."
+
+
 =head2 Message Archives
 
 =head3 Threaded Archive Views
