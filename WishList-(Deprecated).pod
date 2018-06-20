@@ -1,3 +1,16 @@
+=head1 DEPRECATED
+
+Please use Issues: 
+
+L<https://github.com/justingit/dada-mail/issues>
+
+and tag your issue with the label, B<feature request> 
+
+instead of adding your wishlist item, here. 
+
+
+
+
 =head1 Dada Mail Wishlist!
 
 Please add your own Wishes. 
