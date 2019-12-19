@@ -1,1 +1,0 @@
-add a basic mass mailing template like what is in version 9, I like that one better then the new format.
